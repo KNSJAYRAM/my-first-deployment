@@ -1,0 +1,82 @@
+.gc {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  gap: 1rem;
+  padding: 24px;
+  background: radial-gradient(1200px 600px at 10% -10%, #e9f7ff 0%, #ffffff 40%) no-repeat,
+              linear-gradient(180deg, #fafafa, #f3f7ff);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #0f172a;
+  background-color: hsla(180, 100%, 27%, 0.63);
+}
+
+.gc-card {
+  width: min(560px, 92vw);
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 28px 24px;
+  box-shadow:
+    0 10px 20px rgba(15, 23, 42, 0.07),
+    0 3px 6px rgba(15, 23, 42, 0.06);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.gc-confetti {
+  position: absolute;
+  right: 18px;
+  top: 14px;
+  font-size: 20px;
+  opacity: 0.75;
+}
+
+.gc-title {
+  margin: 0 0 4px;
+  font-size: clamp(28px, 4vw, 36px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.gc-subtitle {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #475569; /* slate-600 */
+}
+
+.gc-message {
+  margin: 0 0 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #1f2937; /* gray-800 */
+}
+
+.gc-btn {
+  appearance: none;
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  color: white;
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.25);
+  transition: transform 0.05s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.gc-btn:hover {
+  filter: brightness(1.05);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+}
+
+.gc-btn:active {
+  transform: translateY(1px);
+}
+
+.gc-footer {
+  font-size: 12px;
+  color: #64748b; /* slate-500 */
+}
